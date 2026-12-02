@@ -1,0 +1,5 @@
+import Icon from "../Icon.jsx";
+const promises = [{icon:"leaf", title:"Hill-grown", detail:"Rooted in place"},{icon:"shield",title:"Honestly made",detail:"A thoughtful approach"},{icon:"truck",title:"Delivery check",detail:"Before you order"}];
+export default function TrustStrip() {
+  return <section aria-label="Our promises" className="mx-auto grid max-w-[1200px] grid-cols-1 border-b border-[var(--line)] py-3 md:grid-cols-3 md:py-8">{promises.map(item=><div key={item.title} className="flex min-h-12 items-center justify-start gap-4 border-b border-[var(--line)] px-1 py-3 text-[#1f3d2b] last:border-0 md:justify-center md:border-b-0 md:border-r md:px-10 md:last:border-0"><Icon name={item.icon}/><span><b className="block">{item.title}</b><small className="mt-0.5 block text-[11px] text-[#5c625e]">{item.detail}</small></span></div>)}</section>;
+}
